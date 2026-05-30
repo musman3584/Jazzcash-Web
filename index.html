@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> -->
+   <script src="https://kit.fontawesome.com/eab903273f.js" crossorigin="anonymous"></script>
+
+    <style>
+        body{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+        .navbar
+        {
+            width: 100%;
+            height: 10%;
+            background-color: rgb(106, 105, 105);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+    
+
+
+        }
+        .navleft{
+            display: flex;
+            gap: 30px;
+            margin-left: 40px;
+        }
+        .navleft a{
+            text-decoration: none;
+            color: white;
+        }
+        .navright{
+            display: flex;
+            gap: 30px;
+            margin-right: 20px;
+
+        }
+        .header{
+            width: 100%;
+            height: 15%;
+            
+        }
+        .headerleft{
+            width: 10%;
+            height: 100%;
+            /* background-color: black; */
+        }
+        .headermid{
+            width: 70%;
+            height: 100%;
+        }
+        .headermid a{
+            text-decoration: none; 
+            color: black;
+            
+        }
+        .headerright{
+            width: 30%;
+            height: 100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .tranferlist{
+            width: 100%;
+            /* height: 100%; */
+            background-color: rgb(255, 0, 0);
+            display: flex;
+            flex-direction: row;
+            /* align-items: center;
+             justify-content: center; */
+        }
+        .tranferlist a{
+            text-decoration: none;
+            color: white;
+        }
+        .firstlist{
+            display: flex;
+            justify-content: center;
+        }
+        .secondlist{
+            display: flex;
+            justify-content: center;
+        }
+        .thirdlist{
+            display: flex;
+            justify-content: center;
+        }
+        .fourthlist{
+            display: flex;
+            justify-content: center;
+        }
+        .moversection{
+            width: 100%;
+            height: 60px;
+            display: flex;
+            flex-direction: row;
+        }
+        .mobileaccountandagent{
+            width: 40%;
+            height: 100%;
+            text-align: center;
+
+        }
+        .rightmover{
+            width: 60%;
+            height: 100%;
+            background-color: rgb(255, 13, 0);
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+        .mover{
+            width: 80%;
+            display: inline-block;
+            /* padding-left: 100%; */
+            animation: moveText 10s linear infinite;
+        }
+
+        .mover:hover {
+            animation-play-state: paused;
+        }
+        
+        .mover a{
+            text-decoration: none;
+            color: white;
+            /* background-color: red; */
+        }
+        @keyframes moveText {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+    }
+    .secondimagesection{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 40px;
+        background-color: rgb(219, 216, 216);
+    }
+    .imageheadingone{
+        padding-left: 20px;
+    }
+    .secondimage{
+        text-align: center;
+    }
+    .secondbutton{
+        text-align: right;
+        padding-right: 20px;
+        
+    }
+    .thirdimagesection{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 40px;
+        background-color: rgb(219, 216, 216);
+        margin-right: 10px;
+    }
+    .imageheadingtwo{
+        padding-left: 20px;
+    }
+    .thirdimage{
+        text-align: center;
+    }
+    .thirdbutton{
+        text-align: right;
+        padding-right: 20px;
+        
+    }
+    .helplinecontainer{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-evenly;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    .faq a,
+    .agentlocator a,
+    .career a,
+    .mediacenter a,
+    .contactus a{
+        text-decoration: none;
+        color: black;
+    }
+    .footerlinks{
+    display:flex;
+    justify-content:space-evenly;
+    padding:40px 30px;
+    border-top:1px solid #ddd;
+    border-bottom:1px solid #ddd;
+    flex-wrap:wrap;
+}
+
+.footercolumn{
+    display:flex;
+    flex-direction:column;
+}
+
+.footercolumn h3{
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+.footercolumn a{
+    text-decoration:none;
+    color:#555;
+    margin-bottom:8px;
+    font-size:16px;
+}
+
+.footercolumn a:hover{
+    text-decoration:underline;
+}
+.footersection{
+    display: flex;
+    height: 50px;
+    width:100%;
+    padding: 40px;
+}
+
+.copyright{
+    margin-left: 350px;
+    text-align:center;
+    padding:25px;
+    font-size:16px;
+    color:#666;
+}
+     .faq :hover,
+    .agentlocator :hover,
+    .career :hover,
+    .mediacenter :hover,
+    .contactus :hover{
+        background-color: red;
+
+    }
+     .faq  :hover,
+    .agentlocator  :hover,
+    .career  :hover,
+    .mediacenter  :hover,
+    .contactus  :hover{
+        color: white;
+    }
+   @media (max-width: 1200px){
+    .headerleft{
+        display: none;
+    }
+   .headermid {
+        width: 100%;
+        text-align: center;
+    }
+    .firstimagesection{
+        display: none;
+    }
+    .secondimagesection{
+        display: none;
+    }
+    .thirdimagesection{
+        display: none;
+    }
+   }
+
+
+@media (max-width: 768px) {
+
+    .navbar{
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    .navleft,
+    .navright{
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 10px 0;
+        gap: 15px;
+    }
+
+    .header{
+        display: flex;
+        flex-direction: column ;
+        height: auto;
+        align-items: center;
+    }
+
+    .headerleft,
+    .headermid{
+        width: 100%;
+        text-align: center;
+    }
+
+    .headermid{
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .headerright{
+        flex-direction: column;
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    .headerright input{
+        width: 90% ;
+    }
+
+    .imagecontent img{
+        width: 100%;
+        height: auto;
+    }
+
+    .tranferlist{
+        flex-direction: column;
+    }
+
+    .firstlist,
+    .secondlist,
+    .thirdlist,
+    .fourthlist{
+        width: 100% ;
+        justify-content: center;
+        padding: 10px 0;
+    }
+
+    .moversection{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .mobileaccountandagent,
+    .rightmover{
+        width: 100%;
+    }
+
+    .mobileaccountandagent h1{
+        font-size: 22px;
+    }
+
+    .imagesection{
+        flex-direction: column;
+    }
+
+    .firstimagesection,
+    .secondimagesection,
+    .thirdimagesection{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .firstimagesection img{
+        width: 100% ;
+        height: auto;
+    }
+
+    .helplinecontainer{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .firsthepline,
+    .secondhepline,
+    .thirdhepline{
+        width: 90% ;
+    }
+
+    .thirdlastsection{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .faq,
+    .agentlocator,
+    .career,
+    .mediacenter,
+    .contactus{
+        width: 100%;
+        height: auto ;
+        padding: 20px 0;
+    }
+
+    .footerlinks{
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .footersection{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+    }
+
+    .copyright{
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    .footerlogo img{
+        max-width: 180px;
+        width: 100%;
+        height: auto;
+    }
+    .firsthepline ,
+    .secondhepline ,
+    .thirdhepline {
+        flex-direction: column;
+        width: 100%;
+    }
+}
+
+       
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="navleft">
+            <a href="">Jazz</a>
+            <a href="">Jazzcash</a>
+            <a href="">xIr8S</a>
+            <a href="">Business</a>
+            <a href="">Foundation</a>
+            <a href="">Compliance</a>
+        </div>
+        <div class="navright">
+          <a href="">
+            <img src="OIP (1).jpg" style="height: 30px; width: 30px;">
+          </a>
+          <a href="">
+            <img src="OIP (2).jpg" style="height: 30px; width: 30px;">
+          </a>
+          <a href="">
+            <img src="OIP (3).jpg" style="height: 30px; width: 30px;">
+          </a>
+          <a href="">
+            <img src="OIP.jpg" style="height: 30px; width: 30px;">
+          </a>
+        </div>
+        </div>
+        <div class="header" style="display: flex; flex-direction: row; " >
+            <div class="headerleft">
+                <a href=""><img src="OIP (4).jpg " style="height: 100px; width: 128px;" > </a>
+            </div>
+            <div class="headermid" style="display: flex; flex-direction: row; justify-content: space-evenly; align-items: center;" >
+                <div class="jazzshop">
+                    <a href="">JAZZCASH SHOP</a>
+                </div>
+                <div class="mobileaccount">
+                    <a href="">MOBILE ACCOUNT</a>
+                </div>
+                <div class="digitalpayment">
+                    <a href="">DIGITAL PAYMENT</a>
+                </div>
+                <div class="corporate">
+                    <a href="">CORPORATE</a>
+                </div>
+                <div class="jazzcashforbusiness">
+                    <a href="">JAZZCASH FOR BUSINESS</a>
+                </div>
+            </div>
+            <div class="headerright">
+                <img src="OIP (5).jpg" style="height: 40px; width: 40px;">
+                <input type="text" placeholder="Search" style="height: 40px; width: 70%;">
+            </div>
+        </div>
+        <div class="imagecontent">
+            <img src="OIP (6).jpg" width="100%"; height="70%">
+        </div>
+        <div class="tranferlist" style="display: flex; justify-content: center; align-items: center;">
+            <div class="firstlist"  style="width: 25%; height: 50px; display: flex; flex-direction: row;  align-items: center;">
+             <i class="fa-solid fa-money-bill-transfer" style="height: 30px; width: 50px;"></i>
+                <a href=""> MONEY TRANSFER</a>
+            </div>
+            <div class="secondlist"  style="width: 25%; height: 50px; display: flex; flex-direction: row; align-items: center;">
+                <i class="fa-solid fa-piggy-bank" style="height: 30px; width: 50px;"></i>
+                <a href=""> BANK DEPOSIT</a>
+            </div>
+            <div class="thirdlist"  style="width: 25%; height: 50px; display: flex; flex-direction: row;  align-items: center;">
+              <i class="fa-solid fa-receipt" style="height: 30px; width: 50px;"></i>
+                <a href="">BILL PAYMENT</a>
+            </div>
+            <div class="fourthlist" style="width: 25%; height: 50px; display: flex; flex-direction: row;  align-items: center;">
+                <i class="fa-solid fa-mobile" style="height: 30px; width: 50px;"></i>
+                <a href=""> MOBILE ACCOUNT</a>
+                
+            </div>
+        </div>
+        <div class="moversection">
+            <div class="mobileaccountandagent">
+                <h1>Mobile Account and Agent</h1>
+            </div>
+            <div class="rightmover">
+                <div class="mover" >
+                    <a href="">
+                        <pre>
+                            Cash In Fee Structure:For Cash In between Rs. 50 to 20,000,fee of 0.5% + Tax.For 0.5% of the transaction amount + FED
+                        </pre>
+
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="imagesection" style="width: 100%; height: 100%; display: flex; flex-direction: row;">
+            <div class="firstimagesection" style="width: 50%;">
+                <img src="image1.png" style="width: 640px;">
+            </div>
+            <div class="secondimagesection" style="width: 25%; border: 1px solid black;">
+                <div class="imageheadingone">
+                   <p >Mobile Account and Agent</p>
+                    <p style="color: red;">Send Money to Friends and Family</p>
+                </div>
+                <div class="secondimage">
+                    <img src="image1.png" style="width: 90%;" >
+                </div>
+                <div class="secondbutton">
+                    <button>KNOW MORE</button>
+                </div>
+            </div>
+            <div class="thirdimagesection" style="width: 25%; border: 1px solid black;" >
+                <div class="imageheadingone">
+                    <p>Mobile Account</p>
+                    <pre style="color: red;">Jazzcash introduces ReadyCash loan
+service!</pre>
+                </div>
+
+                 <div class="thirdimage" >
+                    <img src="image1.png" style="width: 90%;">
+                </div>
+                <div class="thirdbutton">
+                    <button>KNOW MORE</button>
+                </div>
+            </div>
+        </div>
+        <div class="contactus" style="width: 100%; padding-left: 10px; border-bottom: 1px solid rgb(74, 74, 74);">
+            <h1>CONTACT US</h1>
+        </div>
+        <div class="helplinecontainer">
+            <div class="firsthepline" style="width: 28%; border: 1px solid rgb(212, 210, 210); display: flex;  justify-content: space-around; padding: 15px;" >
+                <div class="firsthelplineimage" >
+                    <img src="contact-ico-1.png" >
+                </div>
+                <div class="firsthelplinetext">
+                <p>Jazz Customer</p>
+                <p>HELPLINE</p>
+                <p>444</p>
+            </div>
+        </div>
+         <div class="secondhepline" style="width: 28%; border: 1px solid rgb(188, 187, 187); display: flex;  justify-content: space-around; padding: 15px;" >
+            <div class="secondhelplineimage"  >
+                <img src="contact-ico-2.png">
+            </div>
+            <div class="secondhelplinetext">
+                <p>Retailers</p>
+                <p>HELPLINE</p>
+                <p>1344</p>
+            </div>
+        </div>
+         <div class="thirdhepline" style="width: 28%; border: 1px solid rgb(188, 187, 187); display: flex;  justify-content: space-around; padding: 15px; margin-right: 10px;" >
+            <div class="thirdhelplineimage">
+                <img src="contact-ico-3.png" >
+            </div>
+            <div class="thirdhelplinetext">
+                <p>UAN Customer</p>
+                <p>HELPLINE</p>
+                <p>111-124-444</p>
+            </div>
+            
+        </div>
+        </div>
+        <div class="thirdlastsection" style="width: 100%; height: 300px; background-color: rgb(204, 202, 202); display: flex; flex-direction: row;">
+            <div class="faq" style="width: 20%; height: 300px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <a href="">
+                    <img src="faqs.png" alt="">
+                    <p>FAQ's</p>
+                </a>
+            </div>
+            <div class="agentlocator" style="width: 20%; height:300px ; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <a href="">
+                    <img src="find-us.png" style="padding-left:30px;">
+                    <p>Agent Locator</p>
+                </a>
+            </div>
+            <div class="career" style="width: 20%; height: 300px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <a href="">
+                    <img src="careers.png" style="padding-left: 5px;">
+                    <p>Careers</p>
+                </a>
+            </div>
+            <div class="mediacenter" style="width: 20%; height: 300px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <a href="">
+                    <img src="media-center.png" style="padding-left:25px;">
+                    <p>Media Center</p>
+                </a>
+            </div>
+            <div class="contactus" style="width: 20%; height: 300px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <a href="">
+                    <img src="contact-us.png" style="padding-left:17px;">
+                    <p>Contact Us</p>
+                </a>
+            </div>
+        </div>
+        <div class="footerlinks">
+
+    <div class="footercolumn">
+        <h3>JazzCash Shop</h3>
+        <a href="#">Money Transfer</a>
+        <a href="#">Bill Payment</a>
+        <a href="#">Payments</a>
+        <a href="#">Mobile Account Services</a>
+    </div>
+
+    <div class="footercolumn">
+        <h3>Mobile Account</h3>
+        <a href="#">Money Transfer</a>
+        <a href="#">Bill Payment</a>
+        <a href="#">Account Closure Request Process</a>
+    </div>
+
+    <div class="footercolumn">
+        <h3>Corporate</h3>
+        <a href="#">Corporate Disbursement Solutions</a>
+        <a href="#">Corporate Collection Solutions</a>
+    </div>
+
+    <div class="footercolumn">
+        <h3>Digital Payments</h3>
+        <a href="#">Online Payments</a>
+    </div>
+
+    <div class="footercolumn">
+        <h3>Other</h3>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Schedule of Charges</a>
+    </div>
+
+</div>
+<div class="footersection">
+    <div class="footerlogo">
+    <a href="">
+        <img src="jazzcash-logo.png" style="justify-content: center;">
+    </a>
+</div>
+
+<div class="copyright">
+    © Copyrights 2026 JazzCash. All Rights Reserved
+</div>
+</div>
+
+</body>
+</html>
